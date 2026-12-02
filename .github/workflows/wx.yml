@@ -1,0 +1,18 @@
+name: wx
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  wx:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash wx.sh
+      - run: |
+          git config user.name "ppi-wx"
+          git config user.email "ppi-wx@users.noreply.github.com"
+          git add wx.json
+          git diff --cached --quiet || (git commit -m "wx $(date -u +%FT%RZ)" && git push)
