@@ -1,53 +1,37 @@
 {
   "src": "NWS",
   "point": "42.4267,-82.9115",
-  "fetched": "2026-12-05T05:22:23Z",
-  "updateTime": "2026-12-05T02:49:18+00:00",
+  "fetched": "2026-12-05T07:36:30Z",
+  "updateTime": "2026-12-05T06:24:09+00:00",
   "periods": [
-    {
-      "t": "2026-12-05T00:00",
-      "temp": 51,
-      "pop": 11,
-      "wind": 6,
-      "gust": 0,
-      "short": "Mostly Cloudy"
-    },
-    {
-      "t": "2026-12-05T01:00",
-      "temp": 51,
-      "pop": 9,
-      "wind": 6,
-      "gust": 0,
-      "short": "Mostly Cloudy"
-    },
     {
       "t": "2026-12-05T02:00",
       "temp": 50,
-      "pop": 10,
+      "pop": 2,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T03:00",
-      "temp": 50,
-      "pop": 4,
-      "wind": 5,
+      "temp": 49,
+      "pop": 2,
+      "wind": 6,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-05T04:00",
       "temp": 48,
-      "pop": 5,
+      "pop": 3,
       "wind": 5,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-05T05:00",
       "temp": 48,
-      "pop": 7,
+      "pop": 6,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -55,7 +39,7 @@
     {
       "t": "2026-12-05T06:00",
       "temp": 48,
-      "pop": 12,
+      "pop": 4,
       "wind": 3,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -63,32 +47,32 @@
     {
       "t": "2026-12-05T07:00",
       "temp": 47,
-      "pop": 17,
+      "pop": 4,
       "wind": 3,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T08:00",
       "temp": 48,
-      "pop": 10,
+      "pop": 9,
       "wind": 3,
       "gust": 0,
-      "short": "Cloudy"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T09:00",
       "temp": 50,
-      "pop": 4,
-      "wind": 5,
+      "pop": 14,
+      "wind": 3,
       "gust": 0,
-      "short": "Cloudy"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T10:00",
-      "temp": 51,
-      "pop": 4,
-      "wind": 6,
+      "temp": 52,
+      "pop": 8,
+      "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
@@ -96,62 +80,62 @@
       "t": "2026-12-05T11:00",
       "temp": 52,
       "pop": 4,
-      "wind": 7,
+      "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T12:00",
-      "temp": 51,
-      "pop": 4,
-      "wind": 7,
+      "temp": 52,
+      "pop": 7,
+      "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T13:00",
       "temp": 51,
-      "pop": 4,
-      "wind": 8,
+      "pop": 7,
+      "wind": 9,
       "gust": 0,
-      "short": "Cloudy"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T14:00",
       "temp": 51,
-      "pop": 4,
-      "wind": 8,
+      "pop": 6,
+      "wind": 9,
       "gust": 0,
-      "short": "Cloudy"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T15:00",
       "temp": 50,
-      "pop": 4,
-      "wind": 8,
+      "pop": 6,
+      "wind": 9,
       "gust": 0,
-      "short": "Cloudy"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T16:00",
       "temp": 48,
-      "pop": 4,
+      "pop": 5,
       "wind": 8,
       "gust": 0,
-      "short": "Cloudy"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T17:00",
       "temp": 47,
-      "pop": 5,
+      "pop": 6,
       "wind": 7,
       "gust": 0,
-      "short": "Cloudy"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-05T18:00",
       "temp": 45,
-      "pop": 6,
+      "pop": 7,
       "wind": 7,
       "gust": 0,
       "short": "Cloudy"
@@ -159,7 +143,7 @@
     {
       "t": "2026-12-05T19:00",
       "temp": 44,
-      "pop": 0,
+      "pop": 6,
       "wind": 6,
       "gust": 0,
       "short": "Cloudy"
@@ -167,15 +151,15 @@
     {
       "t": "2026-12-05T20:00",
       "temp": 44,
-      "pop": 0,
-      "wind": 5,
+      "pop": 5,
+      "wind": 6,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-05T21:00",
       "temp": 44,
-      "pop": 0,
+      "pop": 5,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -183,47 +167,47 @@
     {
       "t": "2026-12-05T22:00",
       "temp": 43,
-      "pop": 0,
+      "pop": 5,
       "wind": 5,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-05T23:00",
-      "temp": 43,
-      "pop": 0,
-      "wind": 5,
+      "temp": 44,
+      "pop": 4,
+      "wind": 6,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-06T00:00",
       "temp": 44,
-      "pop": 0,
-      "wind": 6,
+      "pop": 4,
+      "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-06T01:00",
-      "temp": 43,
-      "pop": 1,
+      "temp": 42,
+      "pop": 3,
       "wind": 7,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-06T02:00",
       "temp": 44,
-      "pop": 1,
+      "pop": 5,
       "wind": 7,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-06T03:00",
       "temp": 43,
-      "pop": 1,
+      "pop": 4,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -239,7 +223,7 @@
     {
       "t": "2026-12-06T05:00",
       "temp": 44,
-      "pop": 2,
+      "pop": 7,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -247,39 +231,39 @@
     {
       "t": "2026-12-06T06:00",
       "temp": 44,
-      "pop": 19,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-06T07:00",
       "temp": 44,
-      "pop": 36,
+      "pop": 5,
       "wind": 7,
       "gust": 0,
-      "short": "Chance Light Rain"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-06T08:00",
-      "temp": 44,
-      "pop": 36,
-      "wind": 8,
+      "temp": 45,
+      "pop": 9,
+      "wind": 7,
       "gust": 0,
-      "short": "Chance Light Rain"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-06T09:00",
-      "temp": 46,
-      "pop": 36,
-      "wind": 9,
+      "temp": 47,
+      "pop": 13,
+      "wind": 8,
       "gust": 0,
-      "short": "Chance Light Rain"
+      "short": "Cloudy"
     },
     {
       "t": "2026-12-06T10:00",
       "temp": 49,
-      "pop": 36,
+      "pop": 45,
       "wind": 9,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -287,7 +271,7 @@
     {
       "t": "2026-12-06T11:00",
       "temp": 50,
-      "pop": 36,
+      "pop": 25,
       "wind": 9,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -295,24 +279,24 @@
     {
       "t": "2026-12-06T12:00",
       "temp": 51,
-      "pop": 36,
+      "pop": 50,
       "wind": 10,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-06T13:00",
-      "temp": 51,
+      "temp": 52,
       "pop": 100,
-      "wind": 12,
+      "wind": 10,
       "gust": 0,
       "short": "Rain"
     },
     {
       "t": "2026-12-06T14:00",
-      "temp": 52,
+      "temp": 54,
       "pop": 100,
-      "wind": 14,
+      "wind": 12,
       "gust": 0,
       "short": "Rain"
     },
@@ -320,33 +304,33 @@
       "t": "2026-12-06T15:00",
       "temp": 54,
       "pop": 100,
-      "wind": 16,
+      "wind": 14,
       "gust": 0,
       "short": "Rain"
     },
     {
       "t": "2026-12-06T16:00",
-      "temp": 55,
-      "pop": 100,
-      "wind": 17,
+      "temp": 54,
+      "pop": 93,
+      "wind": 15,
       "gust": 0,
       "short": "Rain"
     },
     {
       "t": "2026-12-06T17:00",
-      "temp": 55,
-      "pop": 100,
-      "wind": 17,
+      "temp": 56,
+      "pop": 93,
+      "wind": 16,
       "gust": 0,
       "short": "Rain"
     },
     {
       "t": "2026-12-06T18:00",
-      "temp": 55,
-      "pop": 100,
-      "wind": 17,
+      "temp": 54,
+      "pop": 45,
+      "wind": 16,
       "gust": 0,
-      "short": "Rain"
+      "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-06T19:00",
@@ -366,7 +350,7 @@
     },
     {
       "t": "2026-12-06T21:00",
-      "temp": 54,
+      "temp": 53,
       "pop": 91,
       "wind": 16,
       "gust": 0,
@@ -376,7 +360,7 @@
       "t": "2026-12-06T22:00",
       "temp": 52,
       "pop": 91,
-      "wind": 16,
+      "wind": 14,
       "gust": 0,
       "short": "Light Rain"
     },
@@ -384,22 +368,22 @@
       "t": "2026-12-06T23:00",
       "temp": 51,
       "pop": 91,
-      "wind": 16,
+      "wind": 14,
       "gust": 0,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-07T00:00",
-      "temp": 50,
+      "temp": 49,
       "pop": 91,
-      "wind": 15,
+      "wind": 14,
       "gust": 0,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-07T01:00",
-      "temp": 48,
-      "pop": 35,
+      "temp": 47,
+      "pop": 28,
       "wind": 15,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -407,55 +391,55 @@
     {
       "t": "2026-12-07T02:00",
       "temp": 45,
-      "pop": 35,
-      "wind": 16,
+      "pop": 28,
+      "wind": 15,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-07T03:00",
       "temp": 43,
-      "pop": 35,
+      "pop": 28,
       "wind": 16,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-07T04:00",
-      "temp": 41,
-      "pop": 35,
-      "wind": 17,
+      "temp": 40,
+      "pop": 28,
+      "wind": 16,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-07T05:00",
       "temp": 39,
-      "pop": 35,
-      "wind": 17,
+      "pop": 28,
+      "wind": 16,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-07T06:00",
-      "temp": 38,
-      "pop": 35,
-      "wind": 17,
+      "temp": 37,
+      "pop": 28,
+      "wind": 16,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-07T07:00",
-      "temp": 37,
-      "pop": 2,
+      "temp": 36,
+      "pop": 0,
       "wind": 16,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Partly Sunny"
     },
     {
       "t": "2026-12-07T08:00",
-      "temp": 38,
-      "pop": 2,
+      "temp": 37,
+      "pop": 0,
       "wind": 15,
       "gust": 0,
       "short": "Partly Sunny"
@@ -463,38 +447,38 @@
     {
       "t": "2026-12-07T09:00",
       "temp": 38,
-      "pop": 2,
+      "pop": 0,
       "wind": 15,
       "gust": 0,
       "short": "Partly Sunny"
     },
     {
       "t": "2026-12-07T10:00",
-      "temp": 39,
-      "pop": 2,
+      "temp": 38,
+      "pop": 0,
       "wind": 14,
       "gust": 0,
-      "short": "Partly Sunny"
+      "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-07T11:00",
-      "temp": 40,
-      "pop": 2,
+      "temp": 39,
+      "pop": 0,
       "wind": 14,
       "gust": 0,
-      "short": "Partly Sunny"
+      "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-07T12:00",
-      "temp": 40,
-      "pop": 2,
+      "temp": 39,
+      "pop": 0,
       "wind": 13,
       "gust": 0,
       "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-07T13:00",
-      "temp": 40,
+      "temp": 39,
       "pop": 0,
       "wind": 13,
       "gust": 0,
@@ -502,7 +486,7 @@
     },
     {
       "t": "2026-12-07T14:00",
-      "temp": 40,
+      "temp": 39,
       "pop": 0,
       "wind": 13,
       "gust": 0,
@@ -510,7 +494,7 @@
     },
     {
       "t": "2026-12-07T15:00",
-      "temp": 40,
+      "temp": 39,
       "pop": 0,
       "wind": 12,
       "gust": 0,
@@ -518,7 +502,7 @@
     },
     {
       "t": "2026-12-07T16:00",
-      "temp": 40,
+      "temp": 39,
       "pop": 0,
       "wind": 10,
       "gust": 0,
@@ -534,7 +518,7 @@
     },
     {
       "t": "2026-12-07T18:00",
-      "temp": 37,
+      "temp": 36,
       "pop": 0,
       "wind": 7,
       "gust": 0,
@@ -542,7 +526,7 @@
     },
     {
       "t": "2026-12-07T19:00",
-      "temp": 39,
+      "temp": 35,
       "pop": 0,
       "wind": 6,
       "gust": 0,
@@ -550,62 +534,38 @@
     },
     {
       "t": "2026-12-07T20:00",
-      "temp": 38,
+      "temp": 35,
       "pop": 0,
-      "wind": 6,
+      "wind": 5,
       "gust": 0,
       "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-07T21:00",
-      "temp": 37,
+      "temp": 34,
       "pop": 0,
       "wind": 5,
       "gust": 0,
-      "short": "Partly Cloudy"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-07T22:00",
-      "temp": 36,
+      "temp": 34,
       "pop": 0,
       "wind": 5,
       "gust": 0,
-      "short": "Partly Cloudy"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-07T23:00",
-      "temp": 35,
+      "temp": 33,
       "pop": 0,
       "wind": 5,
       "gust": 0,
-      "short": "Partly Cloudy"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-08T00:00",
-      "temp": 35,
-      "pop": 0,
-      "wind": 3,
-      "gust": 0,
-      "short": "Partly Cloudy"
-    },
-    {
-      "t": "2026-12-08T01:00",
-      "temp": 34,
-      "pop": 0,
-      "wind": 3,
-      "gust": 0,
-      "short": "Mostly Clear"
-    },
-    {
-      "t": "2026-12-08T02:00",
-      "temp": 33,
-      "pop": 0,
-      "wind": 3,
-      "gust": 0,
-      "short": "Mostly Clear"
-    },
-    {
-      "t": "2026-12-08T03:00",
       "temp": 32,
       "pop": 0,
       "wind": 3,
@@ -613,8 +573,32 @@
       "short": "Mostly Clear"
     },
     {
-      "t": "2026-12-08T04:00",
+      "t": "2026-12-08T01:00",
+      "temp": 32,
+      "pop": 0,
+      "wind": 3,
+      "gust": 0,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-08T02:00",
       "temp": 31,
+      "pop": 0,
+      "wind": 3,
+      "gust": 0,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-08T03:00",
+      "temp": 30,
+      "pop": 0,
+      "wind": 3,
+      "gust": 0,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-08T04:00",
+      "temp": 30,
       "pop": 0,
       "wind": 3,
       "gust": 0,
@@ -626,7 +610,7 @@
       "pop": 0,
       "wind": 3,
       "gust": 0,
-      "short": "Mostly Clear"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-08T06:00",
@@ -634,13 +618,13 @@
       "pop": 0,
       "wind": 5,
       "gust": 0,
-      "short": "Sunny"
+      "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-08T07:00",
       "temp": 30,
       "pop": 0,
-      "wind": 5,
+      "wind": 6,
       "gust": 0,
       "short": "Mostly Sunny"
     },
@@ -648,7 +632,7 @@
       "t": "2026-12-08T08:00",
       "temp": 31,
       "pop": 0,
-      "wind": 6,
+      "wind": 7,
       "gust": 0,
       "short": "Mostly Sunny"
     },
@@ -656,7 +640,7 @@
       "t": "2026-12-08T09:00",
       "temp": 33,
       "pop": 0,
-      "wind": 6,
+      "wind": 8,
       "gust": 0,
       "short": "Mostly Sunny"
     },
@@ -664,76 +648,92 @@
       "t": "2026-12-08T10:00",
       "temp": 35,
       "pop": 0,
-      "wind": 7,
+      "wind": 9,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T11:00",
       "temp": 37,
       "pop": 0,
-      "wind": 8,
+      "wind": 10,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T12:00",
-      "temp": 39,
+      "temp": 40,
       "pop": 0,
-      "wind": 9,
+      "wind": 12,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T13:00",
-      "temp": 41,
+      "temp": 42,
       "pop": 0,
-      "wind": 9,
+      "wind": 12,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T14:00",
-      "temp": 42,
+      "temp": 43,
       "pop": 0,
-      "wind": 9,
+      "wind": 12,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T15:00",
-      "temp": 42,
+      "temp": 43,
       "pop": 0,
-      "wind": 9,
+      "wind": 10,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T16:00",
-      "temp": 42,
+      "temp": 43,
       "pop": 0,
-      "wind": 8,
+      "wind": 9,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T17:00",
       "temp": 41,
       "pop": 0,
-      "wind": 7,
+      "wind": 8,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-08T18:00",
       "temp": 39,
       "pop": 0,
-      "wind": 7,
+      "wind": 8,
       "gust": 0,
-      "short": "Partly Cloudy"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-08T19:00",
+      "temp": 38,
+      "pop": 0,
+      "wind": 7,
+      "gust": 0,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-08T20:00",
+      "temp": 37,
+      "pop": 0,
+      "wind": 7,
+      "gust": 0,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-08T21:00",
       "temp": 37,
       "pop": 0,
       "wind": 6,
@@ -741,7 +741,7 @@
       "short": "Mostly Clear"
     },
     {
-      "t": "2026-12-08T20:00",
+      "t": "2026-12-08T22:00",
       "temp": 36,
       "pop": 0,
       "wind": 6,
@@ -749,32 +749,16 @@
       "short": "Mostly Clear"
     },
     {
-      "t": "2026-12-08T21:00",
-      "temp": 35,
-      "pop": 0,
-      "wind": 5,
-      "gust": 0,
-      "short": "Mostly Clear"
-    },
-    {
-      "t": "2026-12-08T22:00",
-      "temp": 35,
-      "pop": 0,
-      "wind": 5,
-      "gust": 0,
-      "short": "Mostly Clear"
-    },
-    {
       "t": "2026-12-08T23:00",
       "temp": 35,
       "pop": 0,
-      "wind": 5,
+      "wind": 6,
       "gust": 0,
       "short": "Mostly Clear"
     },
     {
       "t": "2026-12-09T00:00",
-      "temp": 34,
+      "temp": 35,
       "pop": 0,
       "wind": 5,
       "gust": 0,
@@ -798,7 +782,7 @@
     },
     {
       "t": "2026-12-09T03:00",
-      "temp": 33,
+      "temp": 32,
       "pop": 0,
       "wind": 3,
       "gust": 0,
@@ -831,7 +815,7 @@
     {
       "t": "2026-12-09T07:00",
       "temp": 31,
-      "pop": 1,
+      "pop": 0,
       "wind": 3,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -839,15 +823,15 @@
     {
       "t": "2026-12-09T08:00",
       "temp": 32,
-      "pop": 1,
-      "wind": 5,
+      "pop": 0,
+      "wind": 3,
       "gust": 0,
       "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-09T09:00",
       "temp": 33,
-      "pop": 1,
+      "pop": 0,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -855,95 +839,95 @@
     {
       "t": "2026-12-09T10:00",
       "temp": 35,
-      "pop": 1,
-      "wind": 6,
+      "pop": 0,
+      "wind": 5,
       "gust": 0,
       "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-09T11:00",
       "temp": 37,
-      "pop": 1,
+      "pop": 0,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-09T12:00",
-      "temp": 40,
-      "pop": 1,
-      "wind": 7,
+      "temp": 39,
+      "pop": 0,
+      "wind": 6,
       "gust": 0,
       "short": "Mostly Sunny"
     },
     {
       "t": "2026-12-09T13:00",
-      "temp": 42,
-      "pop": 2,
+      "temp": 41,
+      "pop": 1,
       "wind": 7,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-09T14:00",
-      "temp": 43,
-      "pop": 2,
-      "wind": 7,
+      "temp": 42,
+      "pop": 1,
+      "wind": 8,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-09T15:00",
       "temp": 43,
-      "pop": 2,
-      "wind": 7,
+      "pop": 1,
+      "wind": 8,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-09T16:00",
       "temp": 43,
-      "pop": 2,
-      "wind": 7,
+      "pop": 1,
+      "wind": 8,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-09T17:00",
       "temp": 42,
-      "pop": 2,
-      "wind": 7,
+      "pop": 1,
+      "wind": 8,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Sunny"
     },
     {
       "t": "2026-12-09T18:00",
       "temp": 40,
-      "pop": 2,
-      "wind": 6,
+      "pop": 1,
+      "wind": 7,
       "gust": 0,
-      "short": "Partly Cloudy"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-09T19:00",
-      "temp": 39,
-      "pop": 5,
+      "temp": 38,
+      "pop": 4,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Clear"
     },
     {
       "t": "2026-12-09T20:00",
-      "temp": 38,
-      "pop": 5,
+      "temp": 37,
+      "pop": 4,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Clear"
     },
     {
       "t": "2026-12-09T21:00",
-      "temp": 37,
-      "pop": 5,
+      "temp": 36,
+      "pop": 4,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Clear"
@@ -951,7 +935,7 @@
     {
       "t": "2026-12-09T22:00",
       "temp": 36,
-      "pop": 5,
+      "pop": 4,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Clear"
@@ -959,7 +943,7 @@
     {
       "t": "2026-12-09T23:00",
       "temp": 36,
-      "pop": 5,
+      "pop": 4,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Clear"
@@ -967,7 +951,7 @@
     {
       "t": "2026-12-10T00:00",
       "temp": 35,
-      "pop": 5,
+      "pop": 4,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Clear"
@@ -975,282 +959,298 @@
     {
       "t": "2026-12-10T01:00",
       "temp": 35,
-      "pop": 9,
+      "pop": 7,
       "wind": 5,
       "gust": 0,
-      "short": "Mostly Clear"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-10T02:00",
       "temp": 34,
-      "pop": 9,
+      "pop": 7,
       "wind": 5,
       "gust": 0,
-      "short": "Mostly Clear"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-10T03:00",
       "temp": 34,
-      "pop": 9,
-      "wind": 3,
+      "pop": 7,
+      "wind": 5,
       "gust": 0,
-      "short": "Mostly Clear"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-10T04:00",
       "temp": 33,
-      "pop": 9,
-      "wind": 3,
+      "pop": 7,
+      "wind": 5,
       "gust": 0,
-      "short": "Mostly Clear"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-10T05:00",
       "temp": 32,
-      "pop": 9,
-      "wind": 3,
+      "pop": 7,
+      "wind": 5,
       "gust": 0,
-      "short": "Mostly Clear"
+      "short": "Partly Cloudy"
     },
     {
       "t": "2026-12-10T06:00",
       "temp": 32,
-      "pop": 9,
-      "wind": 3,
-      "gust": 0,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-10T07:00",
-      "temp": 32,
-      "pop": 13,
-      "wind": 3,
-      "gust": 0,
-      "short": "Mostly Sunny"
-    },
-    {
-      "t": "2026-12-10T08:00",
-      "temp": 33,
-      "pop": 13,
-      "wind": 5,
-      "gust": 0,
-      "short": "Mostly Sunny"
-    },
-    {
-      "t": "2026-12-10T09:00",
-      "temp": 35,
-      "pop": 13,
-      "wind": 5,
-      "gust": 0,
-      "short": "Mostly Sunny"
-    },
-    {
-      "t": "2026-12-10T10:00",
-      "temp": 37,
-      "pop": 13,
+      "pop": 7,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Sunny"
     },
     {
-      "t": "2026-12-10T11:00",
-      "temp": 39,
+      "t": "2026-12-10T07:00",
+      "temp": 33,
+      "pop": 13,
+      "wind": 6,
+      "gust": 0,
+      "short": "Partly Sunny"
+    },
+    {
+      "t": "2026-12-10T08:00",
+      "temp": 34,
       "pop": 13,
       "wind": 7,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Partly Sunny"
+    },
+    {
+      "t": "2026-12-10T09:00",
+      "temp": 35,
+      "pop": 13,
+      "wind": 7,
+      "gust": 0,
+      "short": "Partly Sunny"
+    },
+    {
+      "t": "2026-12-10T10:00",
+      "temp": 37,
+      "pop": 13,
+      "wind": 8,
+      "gust": 0,
+      "short": "Partly Sunny"
+    },
+    {
+      "t": "2026-12-10T11:00",
+      "temp": 38,
+      "pop": 13,
+      "wind": 8,
+      "gust": 0,
+      "short": "Partly Sunny"
     },
     {
       "t": "2026-12-10T12:00",
-      "temp": 41,
+      "temp": 40,
       "pop": 13,
-      "wind": 7,
+      "wind": 9,
       "gust": 0,
-      "short": "Mostly Sunny"
+      "short": "Partly Sunny"
     },
     {
       "t": "2026-12-10T13:00",
-      "temp": 42,
-      "pop": 18,
-      "wind": 8,
+      "temp": 41,
+      "pop": 20,
+      "wind": 9,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-10T14:00",
-      "temp": 43,
-      "pop": 18,
-      "wind": 8,
+      "temp": 42,
+      "pop": 20,
+      "wind": 9,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-10T15:00",
       "temp": 42,
-      "pop": 18,
-      "wind": 8,
+      "pop": 20,
+      "wind": 10,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-10T16:00",
       "temp": 42,
-      "pop": 18,
-      "wind": 8,
+      "pop": 20,
+      "wind": 10,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-10T17:00",
       "temp": 41,
-      "pop": 18,
-      "wind": 8,
+      "pop": 20,
+      "wind": 9,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-10T18:00",
-      "temp": 40,
-      "pop": 18,
-      "wind": 7,
+      "temp": 39,
+      "pop": 20,
+      "wind": 9,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-10T19:00",
-      "temp": 39,
-      "pop": 16,
-      "wind": 7,
+      "temp": 38,
+      "pop": 13,
+      "wind": 8,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-10T20:00",
-      "temp": 38,
-      "pop": 16,
-      "wind": 7,
+      "temp": 37,
+      "pop": 13,
+      "wind": 8,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-10T21:00",
-      "temp": 38,
-      "pop": 16,
-      "wind": 6,
+      "temp": 37,
+      "pop": 13,
+      "wind": 8,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-10T22:00",
-      "temp": 38,
-      "pop": 16,
-      "wind": 6,
+      "temp": 37,
+      "pop": 13,
+      "wind": 8,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-10T23:00",
-      "temp": 38,
-      "pop": 16,
-      "wind": 6,
+      "temp": 37,
+      "pop": 13,
+      "wind": 8,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-11T00:00",
-      "temp": 37,
-      "pop": 16,
-      "wind": 6,
+      "temp": 36,
+      "pop": 13,
+      "wind": 7,
       "gust": 0,
-      "short": "Slight Chance Light Rain"
+      "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-11T01:00",
-      "temp": 37,
-      "pop": 12,
-      "wind": 6,
+      "temp": 36,
+      "pop": 8,
+      "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-11T02:00",
-      "temp": 36,
-      "pop": 12,
-      "wind": 6,
+      "temp": 35,
+      "pop": 8,
+      "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-11T03:00",
-      "temp": 36,
-      "pop": 12,
+      "temp": 35,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-11T04:00",
-      "temp": 35,
-      "pop": 12,
+      "temp": 34,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-11T05:00",
-      "temp": 35,
-      "pop": 12,
+      "temp": 34,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2026-12-11T06:00",
-      "temp": 35,
-      "pop": 12,
+      "temp": 34,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Partly Sunny"
     },
     {
       "t": "2026-12-11T07:00",
-      "temp": 35,
-      "pop": 5,
+      "temp": 34,
+      "pop": 3,
       "wind": 7,
       "gust": 0,
       "short": "Partly Sunny"
     },
     {
       "t": "2026-12-11T08:00",
-      "temp": 36,
-      "pop": 5,
+      "temp": 35,
+      "pop": 3,
       "wind": 8,
       "gust": 0,
       "short": "Partly Sunny"
     },
     {
       "t": "2026-12-11T09:00",
-      "temp": 37,
-      "pop": 5,
+      "temp": 36,
+      "pop": 3,
       "wind": 8,
       "gust": 0,
       "short": "Partly Sunny"
     },
     {
       "t": "2026-12-11T10:00",
-      "temp": 38,
-      "pop": 5,
+      "temp": 37,
+      "pop": 3,
       "wind": 9,
       "gust": 0,
       "short": "Partly Sunny"
     },
     {
       "t": "2026-12-11T11:00",
-      "temp": 40,
-      "pop": 5,
+      "temp": 39,
+      "pop": 3,
       "wind": 9,
       "gust": 0,
       "short": "Partly Sunny"
+    },
+    {
+      "t": "2026-12-11T12:00",
+      "temp": 41,
+      "pop": 3,
+      "wind": 10,
+      "gust": 0,
+      "short": "Partly Sunny"
+    },
+    {
+      "t": "2026-12-11T13:00",
+      "temp": 42,
+      "pop": 4,
+      "wind": 10,
+      "gust": 0,
+      "short": "Mostly Sunny"
     }
   ],
   "n": 156
