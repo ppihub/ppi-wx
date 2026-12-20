@@ -1,49 +1,9 @@
 {
   "src": "NWS",
   "point": "42.4267,-82.9115",
-  "fetched": "2026-12-20T13:29:07Z",
-  "updateTime": "2026-12-20T08:35:04+00:00",
+  "fetched": "2026-12-20T18:33:01Z",
+  "updateTime": "2026-12-20T14:49:06+00:00",
   "periods": [
-    {
-      "t": "2026-12-20T08:00",
-      "temp": 33,
-      "pop": 1,
-      "wind": 9,
-      "gust": 0,
-      "short": "Partly Sunny"
-    },
-    {
-      "t": "2026-12-20T09:00",
-      "temp": 34,
-      "pop": 1,
-      "wind": 9,
-      "gust": 0,
-      "short": "Partly Sunny"
-    },
-    {
-      "t": "2026-12-20T10:00",
-      "temp": 35,
-      "pop": 2,
-      "wind": 9,
-      "gust": 0,
-      "short": "Mostly Cloudy"
-    },
-    {
-      "t": "2026-12-20T11:00",
-      "temp": 37,
-      "pop": 3,
-      "wind": 10,
-      "gust": 0,
-      "short": "Mostly Cloudy"
-    },
-    {
-      "t": "2026-12-20T12:00",
-      "temp": 38,
-      "pop": 4,
-      "wind": 10,
-      "gust": 0,
-      "short": "Cloudy"
-    },
     {
       "t": "2026-12-20T13:00",
       "temp": 38,
@@ -1249,6 +1209,46 @@
       "temp": 35,
       "pop": 7,
       "wind": 7,
+      "gust": 0,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2026-12-26T20:00",
+      "temp": 34,
+      "pop": 7,
+      "wind": 7,
+      "gust": 0,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2026-12-26T21:00",
+      "temp": 34,
+      "pop": 7,
+      "wind": 6,
+      "gust": 0,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2026-12-26T22:00",
+      "temp": 33,
+      "pop": 7,
+      "wind": 6,
+      "gust": 0,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2026-12-26T23:00",
+      "temp": 32,
+      "pop": 7,
+      "wind": 6,
+      "gust": 0,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2026-12-27T00:00",
+      "temp": 32,
+      "pop": 7,
+      "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
     }
