@@ -1,9 +1,17 @@
 {
   "src": "NWS",
   "point": "42.4267,-82.9115",
-  "fetched": "2026-12-28T12:30:24Z",
+  "fetched": "2026-12-28T12:45:14Z",
   "updateTime": "2026-12-28T08:24:17+00:00",
   "periods": [
+    {
+      "t": "2026-12-28T06:00",
+      "temp": 32,
+      "pop": 0,
+      "wind": 7,
+      "gust": 0,
+      "short": "Sunny"
+    },
     {
       "t": "2026-12-28T07:00",
       "temp": 32,
@@ -1243,14 +1251,6 @@
       "wind": 8,
       "gust": 0,
       "short": "Mostly Sunny"
-    },
-    {
-      "t": "2027-01-03T18:00",
-      "temp": 38,
-      "pop": 5,
-      "wind": 7,
-      "gust": 0,
-      "short": "Partly Cloudy"
     }
   ],
   "n": 156
