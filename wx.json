@@ -1,29 +1,13 @@
 {
   "src": "NWS",
   "point": "42.4267,-82.9115",
-  "fetched": "2027-01-01T18:33:38Z",
-  "updateTime": "2027-01-01T15:13:15+00:00",
+  "fetched": "2027-01-01T20:53:57Z",
+  "updateTime": "2027-01-01T18:24:14+00:00",
   "periods": [
-    {
-      "t": "2027-01-01T13:00",
-      "temp": 39,
-      "pop": 1,
-      "wind": 7,
-      "gust": 0,
-      "short": "Cloudy"
-    },
-    {
-      "t": "2027-01-01T14:00",
-      "temp": 40,
-      "pop": 1,
-      "wind": 6,
-      "gust": 0,
-      "short": "Mostly Cloudy"
-    },
     {
       "t": "2027-01-01T15:00",
       "temp": 40,
-      "pop": 4,
+      "pop": 3,
       "wind": 6,
       "gust": 0,
       "short": "Slight Chance Drizzle"
@@ -31,7 +15,7 @@
     {
       "t": "2027-01-01T16:00",
       "temp": 40,
-      "pop": 2,
+      "pop": 3,
       "wind": 6,
       "gust": 0,
       "short": "Slight Chance Drizzle"
@@ -39,7 +23,7 @@
     {
       "t": "2027-01-01T17:00",
       "temp": 39,
-      "pop": 1,
+      "pop": 3,
       "wind": 6,
       "gust": 0,
       "short": "Slight Chance Drizzle"
@@ -47,7 +31,7 @@
     {
       "t": "2027-01-01T18:00",
       "temp": 38,
-      "pop": 1,
+      "pop": 3,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -55,7 +39,7 @@
     {
       "t": "2027-01-01T19:00",
       "temp": 36,
-      "pop": 8,
+      "pop": 0,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -63,7 +47,7 @@
     {
       "t": "2027-01-01T20:00",
       "temp": 35,
-      "pop": 1,
+      "pop": 0,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -111,7 +95,7 @@
     {
       "t": "2027-01-02T02:00",
       "temp": 32,
-      "pop": 1,
+      "pop": 0,
       "wind": 7,
       "gust": 0,
       "short": "Partly Cloudy"
@@ -127,7 +111,7 @@
     {
       "t": "2027-01-02T04:00",
       "temp": 32,
-      "pop": 1,
+      "pop": 0,
       "wind": 7,
       "gust": 0,
       "short": "Partly Cloudy"
@@ -535,7 +519,7 @@
     {
       "t": "2027-01-04T07:00",
       "temp": 32,
-      "pop": 1,
+      "pop": 0,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -543,7 +527,7 @@
     {
       "t": "2027-01-04T08:00",
       "temp": 33,
-      "pop": 1,
+      "pop": 0,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -551,7 +535,7 @@
     {
       "t": "2027-01-04T09:00",
       "temp": 35,
-      "pop": 1,
+      "pop": 0,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -559,7 +543,7 @@
     {
       "t": "2027-01-04T10:00",
       "temp": 37,
-      "pop": 1,
+      "pop": 0,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -567,7 +551,7 @@
     {
       "t": "2027-01-04T11:00",
       "temp": 39,
-      "pop": 1,
+      "pop": 0,
       "wind": 9,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -575,7 +559,7 @@
     {
       "t": "2027-01-04T12:00",
       "temp": 41,
-      "pop": 1,
+      "pop": 0,
       "wind": 9,
       "gust": 0,
       "short": "Mostly Sunny"
@@ -583,7 +567,7 @@
     {
       "t": "2027-01-04T13:00",
       "temp": 43,
-      "pop": 10,
+      "pop": 2,
       "wind": 9,
       "gust": 0,
       "short": "Partly Sunny"
@@ -591,7 +575,7 @@
     {
       "t": "2027-01-04T14:00",
       "temp": 44,
-      "pop": 10,
+      "pop": 2,
       "wind": 9,
       "gust": 0,
       "short": "Partly Sunny"
@@ -599,7 +583,7 @@
     {
       "t": "2027-01-04T15:00",
       "temp": 44,
-      "pop": 10,
+      "pop": 2,
       "wind": 8,
       "gust": 0,
       "short": "Partly Sunny"
@@ -607,7 +591,7 @@
     {
       "t": "2027-01-04T16:00",
       "temp": 43,
-      "pop": 10,
+      "pop": 2,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -615,7 +599,7 @@
     {
       "t": "2027-01-04T17:00",
       "temp": 42,
-      "pop": 10,
+      "pop": 2,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -623,23 +607,23 @@
     {
       "t": "2027-01-04T18:00",
       "temp": 41,
-      "pop": 10,
+      "pop": 2,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-04T19:00",
-      "temp": 40,
-      "pop": 19,
+      "temp": 41,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-04T20:00",
-      "temp": 40,
-      "pop": 19,
+      "temp": 41,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -647,7 +631,7 @@
     {
       "t": "2027-01-04T21:00",
       "temp": 40,
-      "pop": 19,
+      "pop": 8,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -655,15 +639,15 @@
     {
       "t": "2027-01-04T22:00",
       "temp": 40,
-      "pop": 19,
+      "pop": 8,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-04T23:00",
-      "temp": 39,
-      "pop": 19,
+      "temp": 40,
+      "pop": 8,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -671,15 +655,15 @@
     {
       "t": "2027-01-05T00:00",
       "temp": 39,
-      "pop": 19,
+      "pop": 8,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-05T01:00",
-      "temp": 38,
-      "pop": 6,
+      "temp": 39,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -687,15 +671,15 @@
     {
       "t": "2027-01-05T02:00",
       "temp": 38,
-      "pop": 6,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-05T03:00",
-      "temp": 37,
-      "pop": 6,
+      "temp": 38,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -703,7 +687,7 @@
     {
       "t": "2027-01-05T04:00",
       "temp": 37,
-      "pop": 6,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -711,23 +695,23 @@
     {
       "t": "2027-01-05T05:00",
       "temp": 37,
-      "pop": 6,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-05T06:00",
-      "temp": 37,
-      "pop": 6,
+      "temp": 36,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
-      "short": "Mostly Cloudy"
+      "short": "Partly Sunny"
     },
     {
       "t": "2027-01-05T07:00",
       "temp": 37,
-      "pop": 5,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -735,7 +719,7 @@
     {
       "t": "2027-01-05T08:00",
       "temp": 38,
-      "pop": 5,
+      "pop": 10,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -743,7 +727,7 @@
     {
       "t": "2027-01-05T09:00",
       "temp": 39,
-      "pop": 5,
+      "pop": 10,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -751,7 +735,7 @@
     {
       "t": "2027-01-05T10:00",
       "temp": 41,
-      "pop": 5,
+      "pop": 10,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -759,7 +743,7 @@
     {
       "t": "2027-01-05T11:00",
       "temp": 42,
-      "pop": 5,
+      "pop": 10,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -767,15 +751,15 @@
     {
       "t": "2027-01-05T12:00",
       "temp": 44,
-      "pop": 5,
+      "pop": 10,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-05T13:00",
-      "temp": 46,
-      "pop": 11,
+      "temp": 45,
+      "pop": 24,
       "wind": 8,
       "gust": 0,
       "short": "Slight Chance Light Rain"
@@ -783,7 +767,7 @@
     {
       "t": "2027-01-05T14:00",
       "temp": 46,
-      "pop": 11,
+      "pop": 24,
       "wind": 8,
       "gust": 0,
       "short": "Slight Chance Light Rain"
@@ -791,55 +775,55 @@
     {
       "t": "2027-01-05T15:00",
       "temp": 47,
-      "pop": 11,
-      "wind": 8,
+      "pop": 24,
+      "wind": 7,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2027-01-05T16:00",
       "temp": 47,
-      "pop": 11,
+      "pop": 24,
       "wind": 7,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2027-01-05T17:00",
-      "temp": 46,
-      "pop": 11,
-      "wind": 6,
+      "temp": 47,
+      "pop": 24,
+      "wind": 7,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2027-01-05T18:00",
-      "temp": 45,
-      "pop": 11,
+      "temp": 46,
+      "pop": 24,
       "wind": 6,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2027-01-05T19:00",
-      "temp": 44,
-      "pop": 32,
-      "wind": 5,
+      "temp": 45,
+      "pop": 34,
+      "wind": 6,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-05T20:00",
-      "temp": 43,
-      "pop": 32,
-      "wind": 5,
+      "temp": 44,
+      "pop": 34,
+      "wind": 6,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-05T21:00",
       "temp": 43,
-      "pop": 32,
+      "pop": 34,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -847,7 +831,7 @@
     {
       "t": "2027-01-05T22:00",
       "temp": 42,
-      "pop": 32,
+      "pop": 34,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -855,7 +839,7 @@
     {
       "t": "2027-01-05T23:00",
       "temp": 42,
-      "pop": 32,
+      "pop": 34,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -863,7 +847,7 @@
     {
       "t": "2027-01-06T00:00",
       "temp": 42,
-      "pop": 32,
+      "pop": 34,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -871,7 +855,7 @@
     {
       "t": "2027-01-06T01:00",
       "temp": 42,
-      "pop": 30,
+      "pop": 33,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -879,15 +863,15 @@
     {
       "t": "2027-01-06T02:00",
       "temp": 41,
-      "pop": 30,
+      "pop": 33,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T03:00",
-      "temp": 40,
-      "pop": 30,
+      "temp": 41,
+      "pop": 33,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -895,7 +879,7 @@
     {
       "t": "2027-01-06T04:00",
       "temp": 40,
-      "pop": 30,
+      "pop": 33,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -903,7 +887,7 @@
     {
       "t": "2027-01-06T05:00",
       "temp": 39,
-      "pop": 30,
+      "pop": 33,
       "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -911,39 +895,39 @@
     {
       "t": "2027-01-06T06:00",
       "temp": 39,
-      "pop": 30,
-      "wind": 3,
+      "pop": 33,
+      "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T07:00",
       "temp": 39,
-      "pop": 21,
-      "wind": 3,
+      "pop": 26,
+      "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T08:00",
       "temp": 40,
-      "pop": 21,
-      "wind": 3,
+      "pop": 26,
+      "wind": 5,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T09:00",
       "temp": 41,
-      "pop": 21,
-      "wind": 5,
+      "pop": 26,
+      "wind": 6,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T10:00",
       "temp": 42,
-      "pop": 21,
+      "pop": 26,
       "wind": 6,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -951,7 +935,7 @@
     {
       "t": "2027-01-06T11:00",
       "temp": 44,
-      "pop": 21,
+      "pop": 26,
       "wind": 7,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -959,7 +943,7 @@
     {
       "t": "2027-01-06T12:00",
       "temp": 46,
-      "pop": 21,
+      "pop": 26,
       "wind": 8,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -967,7 +951,7 @@
     {
       "t": "2027-01-06T13:00",
       "temp": 47,
-      "pop": 20,
+      "pop": 26,
       "wind": 8,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -975,7 +959,7 @@
     {
       "t": "2027-01-06T14:00",
       "temp": 48,
-      "pop": 20,
+      "pop": 26,
       "wind": 8,
       "gust": 0,
       "short": "Chance Light Rain"
@@ -983,55 +967,55 @@
     {
       "t": "2027-01-06T15:00",
       "temp": 49,
-      "pop": 20,
+      "pop": 26,
       "wind": 8,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T16:00",
-      "temp": 48,
-      "pop": 20,
+      "temp": 49,
+      "pop": 26,
       "wind": 7,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T17:00",
-      "temp": 47,
-      "pop": 20,
+      "temp": 48,
+      "pop": 26,
       "wind": 6,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T18:00",
-      "temp": 46,
-      "pop": 20,
+      "temp": 47,
+      "pop": 26,
       "wind": 6,
       "gust": 0,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-06T19:00",
-      "temp": 44,
-      "pop": 24,
+      "temp": 46,
+      "pop": 20,
       "wind": 5,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2027-01-06T20:00",
-      "temp": 44,
-      "pop": 24,
+      "temp": 45,
+      "pop": 20,
       "wind": 5,
       "gust": 0,
       "short": "Slight Chance Light Rain"
     },
     {
       "t": "2027-01-06T21:00",
-      "temp": 43,
-      "pop": 24,
+      "temp": 44,
+      "pop": 20,
       "wind": 5,
       "gust": 0,
       "short": "Slight Chance Light Rain"
@@ -1039,7 +1023,7 @@
     {
       "t": "2027-01-06T22:00",
       "temp": 43,
-      "pop": 24,
+      "pop": 20,
       "wind": 5,
       "gust": 0,
       "short": "Slight Chance Light Rain"
@@ -1047,7 +1031,7 @@
     {
       "t": "2027-01-06T23:00",
       "temp": 43,
-      "pop": 24,
+      "pop": 20,
       "wind": 5,
       "gust": 0,
       "short": "Slight Chance Light Rain"
@@ -1055,7 +1039,7 @@
     {
       "t": "2027-01-07T00:00",
       "temp": 42,
-      "pop": 24,
+      "pop": 20,
       "wind": 5,
       "gust": 0,
       "short": "Slight Chance Light Rain"
@@ -1063,15 +1047,15 @@
     {
       "t": "2027-01-07T01:00",
       "temp": 42,
-      "pop": 25,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-07T02:00",
-      "temp": 42,
-      "pop": 25,
+      "temp": 41,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1079,7 +1063,7 @@
     {
       "t": "2027-01-07T03:00",
       "temp": 41,
-      "pop": 25,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1087,7 +1071,7 @@
     {
       "t": "2027-01-07T04:00",
       "temp": 40,
-      "pop": 25,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1095,7 +1079,7 @@
     {
       "t": "2027-01-07T05:00",
       "temp": 39,
-      "pop": 25,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1103,7 +1087,7 @@
     {
       "t": "2027-01-07T06:00",
       "temp": 39,
-      "pop": 25,
+      "pop": 10,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1111,7 +1095,7 @@
     {
       "t": "2027-01-07T07:00",
       "temp": 39,
-      "pop": 10,
+      "pop": 8,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1119,7 +1103,7 @@
     {
       "t": "2027-01-07T08:00",
       "temp": 40,
-      "pop": 10,
+      "pop": 8,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1127,7 +1111,7 @@
     {
       "t": "2027-01-07T09:00",
       "temp": 41,
-      "pop": 10,
+      "pop": 8,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1135,7 +1119,7 @@
     {
       "t": "2027-01-07T10:00",
       "temp": 42,
-      "pop": 10,
+      "pop": 8,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1143,7 +1127,7 @@
     {
       "t": "2027-01-07T11:00",
       "temp": 44,
-      "pop": 10,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1151,23 +1135,23 @@
     {
       "t": "2027-01-07T12:00",
       "temp": 46,
-      "pop": 10,
+      "pop": 8,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-07T13:00",
-      "temp": 48,
-      "pop": 9,
+      "temp": 47,
+      "pop": 8,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-07T14:00",
-      "temp": 49,
-      "pop": 9,
+      "temp": 48,
+      "pop": 8,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1175,7 +1159,7 @@
     {
       "t": "2027-01-07T15:00",
       "temp": 49,
-      "pop": 9,
+      "pop": 8,
       "wind": 8,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1183,7 +1167,7 @@
     {
       "t": "2027-01-07T16:00",
       "temp": 49,
-      "pop": 9,
+      "pop": 8,
       "wind": 7,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1191,7 +1175,7 @@
     {
       "t": "2027-01-07T17:00",
       "temp": 48,
-      "pop": 9,
+      "pop": 8,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
@@ -1199,14 +1183,14 @@
     {
       "t": "2027-01-07T18:00",
       "temp": 47,
-      "pop": 9,
+      "pop": 8,
       "wind": 6,
       "gust": 0,
       "short": "Mostly Cloudy"
     },
     {
       "t": "2027-01-07T19:00",
-      "temp": 45,
+      "temp": 46,
       "pop": 12,
       "wind": 5,
       "gust": 0,
@@ -1248,6 +1232,22 @@
       "t": "2027-01-08T00:00",
       "temp": 43,
       "pop": 12,
+      "wind": 5,
+      "gust": 0,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-08T01:00",
+      "temp": 43,
+      "pop": 13,
+      "wind": 5,
+      "gust": 0,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-08T02:00",
+      "temp": 42,
+      "pop": 13,
       "wind": 5,
       "gust": 0,
       "short": "Mostly Cloudy"
